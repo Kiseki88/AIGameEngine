@@ -1,0 +1,7 @@
+airllm
+fastapi
+uvicorn
+pydantic
+python-dotenv
+optimum<1.20.0
+accelerate
